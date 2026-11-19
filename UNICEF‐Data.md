@@ -59,8 +59,8 @@ UNICEF Data 汇集全球儿童和妇女状况的统计数据，提供具有国�
 
 - 页面创建者：OctopusKiss
 - 审核者：待安排
-- 创建日期：2026年11月17日
-- 最近核验日期：2026年11月17日
+- 创建日期：2026年11月19日
+- 最近核验日期：2026年11月19日
 - 修改内容：完成初稿，记录主题浏览、国家查询和 XLSX 下载实践。
 - 相关 Issue：暂无
 
@@ -72,4 +72,4 @@ UNICEF Data 汇集全球儿童和妇女状况的统计数据，提供具有国�
 - [开放数据及许可提示](https://data.unicef.org/open-data/)
 - [CC BY 3.0 IGO 许可说明](https://creativecommons.org/licenses/by/3.0/igo/)
 
-[返回人群健康专题导航](Population-Health-Data)
+[返回人群健康专题导航](https://github.com/OvOlyh/our-ML-course-Note/wiki/Population%E2%80%90Health%E2%80%90Data)
