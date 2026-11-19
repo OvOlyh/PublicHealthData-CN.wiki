@@ -5,6 +5,6 @@
 ### 人群健康与开放数据资源
 
 - [专题导航](https://github.com/OvOlyh/our-ML-course-Note/wiki/Population-Health-Data)
-- [UNICEF Data](https://github.com/OvOlyh/our-ML-course-Note/wiki/UNICEF-Data)
+- [UNICEF Data](https://github.com/OvOlyh/our-ML-course-Note/wiki/UNICEF%E2%80%90Data)
 - [NHANES](https://github.com/OvOlyh/our-ML-course-Note/wiki/NHANES)
 - [HealthData.gov](https://github.com/OvOlyh/our-ML-course-Note/wiki/HealthData-gov)
