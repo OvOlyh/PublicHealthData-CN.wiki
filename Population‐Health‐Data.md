@@ -6,7 +6,7 @@
 
 | 资源 | 类型 | 主要用途 |
 |---|---|---|
-| [UNICEF Data](UNICEF-Data) | 国际专题统计数据平台 | 查找全球儿童与妇女状况指标 |
+| [UNICEF Data](https://github.com/OvOlyh/our-ML-course-Note/wiki/UNICEF-Data) | 国际专题统计数据平台 | 查找全球儿童与妇女状况指标 |
 | [NHANES](NHANES) | 全国性健康与营养调查 | 获取美国健康与营养调查数据 |
 | [HealthData.gov](HealthData-gov) | 综合开放数据门户 | 检索多来源健康与公共服务数据 |
 
