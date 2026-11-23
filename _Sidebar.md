@@ -22,3 +22,7 @@
   - [UNICEF Data](https://github.com/OvOlyh/our-ML-course-Note/wiki/UNICEF%E2%80%90Data)
   - [NHANES](https://github.com/OvOlyh/our-ML-course-Note/wiki/NHANES)
   - [HealthData.gov](https://github.com/OvOlyh/our-ML-course-Note/wiki/HealthData%E2%80%90gov)
+
+### 协作与维护
+
+- [[资源收录与审核规范]]
