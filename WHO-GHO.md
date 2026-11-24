@@ -6,7 +6,6 @@
 - 来源机构：世界卫生组织（World Health Organization，WHO）
 - 资源类型：全球健康指标与统计数据平台
 - 官方网站：https://www.who.int/data/gho/
-- 原英文资料链接：https://github.com/geniusrise/awesome-healthcare-datasets#public-health-data
 - 主要服务对象：公共卫生研究人员、政策制定者、学生及需要国际健康指标的用户
 
 ## 2. 资源概述
