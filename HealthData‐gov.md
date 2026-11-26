@@ -93,4 +93,4 @@ HealthData.gov 提供健康与公共服务领域的数据、工具和资源，�
 - [示例数据集的 CDC 原始页面](https://chronicdata.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Policy-and/k8w5-7ju6)
 - 本次下载文件：Nutrition,_Physical_Activity,_and_Obesity_-_Policy_and_Environmental_Data_20261118.csv
 
-[返回人群健康专题导航](https://github.com/OvOlyh/our-ML-course-Note/wiki/Population-Health-Data)
+[返回人群健康专题导航](https://github.com/OvOlyh/PublicHealthData-CN/wiki/Population%E2%80%90Health%E2%80%90Data)
