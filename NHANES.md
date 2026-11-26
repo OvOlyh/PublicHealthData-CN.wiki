@@ -79,7 +79,7 @@ DEMO_L 包含该时期全部调查参与者的人口统计信息及样本权重�
 
 ### 相关资源与选用建议
 
-本资源适合研究美国人群的健康与营养状况，分析时需考虑调查设计。若需全球儿童健康指标，可查看 [UNICEF Data](https://github.com/OvOlyh/our-ML-course-Note/wiki/UNICEF-Data)；若需查找其他来源的健康数据，可查看 [HealthData.gov](https://github.com/OvOlyh/our-ML-course-Note/wiki/HealthData-gov)。
+本资源适合研究美国人群的健康与营养状况，分析时需考虑调查设计。若需全球儿童健康指标，可查看 [UNICEF Data](https://github.com/OvOlyh/PublicHealthData-CN/wiki/UNICEF%E2%80%90Data)；若需查找其他来源的健康数据，可查看 [HealthData.gov](https://github.com/OvOlyh/our-ML-course-Note/wiki/HealthData-gov)。
 
 ## 8. 知识维护记录
 
