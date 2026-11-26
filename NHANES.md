@@ -103,4 +103,4 @@ DEMO_L 包含该时期全部调查参与者的人口统计信息及样本权重�
 
 ---
 
-[返回人群健康专题导航](https://github.com/OvOlyh/our-ML-course-Note/wiki/Population-Health-Data)
+[返回人群健康专题导航](https://github.com/OvOlyh/PublicHealthData-CN/wiki/Population%E2%80%90Health%E2%80%90Data)
