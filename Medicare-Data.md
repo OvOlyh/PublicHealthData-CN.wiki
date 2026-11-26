@@ -9,9 +9,9 @@
 - 所属分类：卫生服务
 - 来源机构：美国医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services，CMS）
 - 资源类型：美国医疗保障、医疗服务利用及医疗卫生资源开放数据平台
-- 官方网站：[[CMS Data](https://data.cms.gov/)]
-- 医疗服务提供者数据平台：[[Provider Data Catalog](https://data.cms.gov/provider-data/)]
-- 官方开发者平台：[[CMS Developer Tools](https://developer.cms.gov/)]
+- 官方网站：[CMS Data](https://data.cms.gov/)
+- 医疗服务提供者数据平台：[Provider Data Catalog](https://data.cms.gov/provider-data/)
+- 官方开发者平台：[CMS Developer Tools](https://developer.cms.gov/)
 - 主要服务对象：公共卫生研究人员、卫生政策制定者、卫生服务研究人员、医疗管理人员及需要开展美国医疗保障数据分析的用户
 
 ## 2. 资源概述
@@ -82,7 +82,7 @@ CMS Data 并不存在适用于所有数据集的统一字段结构，具体字�
 
 **获取路径二：通过 Provider Data Catalog 查询**
 
-1. 进入 [[CMS Provider Data Catalog](https://data.cms.gov/provider-data/)]。
+1. 进入 [CMS Provider Data Catalog](https://data.cms.gov/provider-data/)。
 2. 根据研究主题选择相应类别，例如 Hospitals、Nursing Homes 或 Physicians。
 3. 检索需要的医疗机构或医疗服务提供者数据集。
 4. 进入数据集详情页面，查看数据表、数据字典及 API 文档。
@@ -90,7 +90,7 @@ CMS Data 并不存在适用于所有数据集的统一字段结构，具体字�
 
 **获取路径三：通过 CMS Data API 获取数据**
 
-1. 进入 [[CMS Data API 官方文档](https://data.cms.gov/api-docs)]。
+1. 进入 [CMS Data API 官方文档](https://data.cms.gov/api-docs)。
 2. 在 CMS Data 中检索需要的数据集，进入对应的数据集详情页面。
 3. 点击 Access API，获取该数据集的唯一标识符（Dataset ID）。
 4. 根据 API 文档构建数据请求地址。
@@ -138,7 +138,7 @@ API 地址示例：
 
 ### 相关资源与选用建议
 
-若研究重点是国际卫生支出、医疗资源及卫生服务利用的跨国比较，可进一步查看 [[OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)]。
+若研究重点是国际卫生支出、医疗资源及卫生服务利用的跨国比较，可进一步查看 [OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)。
 
 ## 8. 知识维护记录
 
@@ -151,11 +151,11 @@ API 地址示例：
 
 ## 9. 参考来源
 
-- [[CMS Data 官方数据门户](https://data.cms.gov/)]
-- [[CMS Data About 页面](https://data.cms.gov/about)]
-- [[CMS Data API 官方文档](https://data.cms.gov/api-docs)]
-- [[CMS Developer Tools - Data.CMS.gov](https://developer.cms.gov/data-cms)]
-- [[CMS Provider Data Catalog](https://data.cms.gov/provider-data/)]
-- [[Provider Data Catalog - About](https://data.cms.gov/provider-data/about)]
-- [[CMS Data Available to Everyone](https://www.cms.gov/data-research/cms-data/data-available-everyone)]
-- [[CMS Data FAQ](https://data.cms.gov/sites/default/files/2026-09/7959b87b-b862-40c2-9d8c-a1b12ec6c0a0/API%20FAQ%201_7.pdf)]
+- [CMS Data 官方数据门户](https://data.cms.gov/)
+- [CMS Data About 页面](https://data.cms.gov/about)
+- [CMS Data API 官方文档](https://data.cms.gov/api-docs)
+- [CMS Developer Tools - Data.CMS.gov](https://developer.cms.gov/data-cms)
+- [CMS Provider Data Catalog](https://data.cms.gov/provider-data/)
+- [Provider Data Catalog - About](https://data.cms.gov/provider-data/about)
+- [CMS Data Available to Everyone](https://www.cms.gov/data-research/cms-data/data-available-everyone)
+- [CMS Data FAQ](https://data.cms.gov/sites/default/files/2026-09/7959b87b-b862-40c2-9d8c-a1b12ec6c0a0/API%20FAQ%201_7.pdf)
