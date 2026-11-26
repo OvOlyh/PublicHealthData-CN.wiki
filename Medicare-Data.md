@@ -138,7 +138,7 @@ API 地址示例：
 
 ### 相关资源与选用建议
 
-若研究重点是国际卫生支出、医疗资源及卫生服务利用的跨国比较，可进一步查看 [[OECD Health](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)]。
+若研究重点是国际卫生支出、医疗资源及卫生服务利用的跨国比较，可进一步查看 [[OECD Health](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)]。
 
 ## 8. 知识维护记录
 
