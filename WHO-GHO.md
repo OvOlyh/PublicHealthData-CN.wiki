@@ -41,6 +41,16 @@ GHO 是综合指标平台，不是单一调查或单一疾病数据库。不同�
 - 获取路径一：进入 GHO 的 **Indicators**，检索指标名称，打开指标页面，记录指标定义、代码、单位、国家、年份和拆分维度。
 - 获取路径二：阅读 **GHO OData API** 文档，通过指标代码和筛选条件获取结构化数据。
 
+### 可复现示例：查询中国出生预期寿命
+
+以下请求筛选中国（`CHN`）、男女合计（`SEX_BTSX`），只返回地区、年份、性别、估计值及区间，并按年份排序：
+
+```text
+https://ghoapi.azureedge.net/api/WHOSIS_000001?%24filter=SpatialDim%20eq%20%27CHN%27%20and%20Dim1%20eq%20%27SEX_BTSX%27&%24select=SpatialDim,TimeDim,Dim1,NumericValue,Low,High&%24orderby=TimeDim&%24format=json
+```
+
+2026年11月26日初次核验时，该请求返回 24 条记录，年份为 2000—2023 年。
+
 ### [[实践：WHO GHO——从指标检索到可复现 API 查询]]
 
 ## 5. 适用研究场景
