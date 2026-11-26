@@ -75,7 +75,7 @@ HealthData.gov 提供健康与公共服务领域的数据、工具和资源，�
 
 ### 相关资源与选用建议
 
-本资源适合先检索数据，再追溯发布机构及具体获取条件。若已有全球儿童健康指标需求，可查看 [UNICEF Data](UNICEF-Data)；若需美国健康与营养调查数据，可查看 [NHANES](NHANES)。
+本资源适合先检索数据，再追溯发布机构及具体获取条件。若已有全球儿童健康指标需求，可查看 [UNICEF Data](https://github.com/OvOlyh/PublicHealthData-CN/wiki/UNICEF%E2%80%90Data)；若需美国健康与营养调查数据，可查看 [NHANES](NHANES)。
 
 ## 8. 知识维护记录
 
