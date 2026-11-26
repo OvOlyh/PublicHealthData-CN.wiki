@@ -105,7 +105,7 @@ API 地址示例：
 
 例如，可以通过 `size` 和 `offset` 参数控制返回记录数量和分页位置。
 
-官方 API 文档：[[CMS Data API Documentation]
+官方 API 文档：[[CMS Data API Documentation]]
 
 ## 5. 适用研究场景
 
