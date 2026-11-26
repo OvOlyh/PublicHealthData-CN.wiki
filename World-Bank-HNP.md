@@ -118,7 +118,7 @@ API 查询地址示例：
 
 ### 相关资源与选用建议
 
-若研究重点是全球健康指标、疾病与死亡情况，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是不同国家卫生系统、卫生支出及医疗服务利用情况，可查看 [[OECD Health](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]。
+若研究重点是全球健康指标、疾病与死亡情况，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是不同国家卫生系统、卫生支出及医疗服务利用情况，可查看 [[OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)]。
 
 ## 8. 知识维护记录
 
