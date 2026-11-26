@@ -113,7 +113,7 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 ### 相关资源与选用建议
 
-若研究重点是全球疾病、死亡及健康危险因素相关指标，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)]。
+若研究重点是全球疾病、死亡及健康危险因素相关指标，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)]。
 
 ## 8. 知识维护记录
 
