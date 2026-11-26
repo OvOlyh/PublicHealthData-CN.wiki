@@ -9,7 +9,7 @@
 - 所属分类：卫生服务
 - 来源机构：世界银行（World Bank）
 - 资源类型：全球卫生、营养与人口统计数据平台
-- 官方网站：[[World Bank HNP DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)]
+- 官方网站：[World Bank HNP DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)
 - 主要服务对象：公共卫生研究人员、卫生政策制定者、人口学研究人员、学生及需要开展国际卫生统计分析的用户
 
 ## 2. 资源概述
@@ -66,7 +66,7 @@ HNP 是综合性统计数据库，并非单一调查或患者级医疗数据库�
 
 **获取路径一：通过 DataBank 网页查询与下载**
 
-1. 进入 [[World Bank HNP DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)]官方页面。
+1. 进入 [World Bank HNP DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)官方页面。
 2. 在 Country 中选择需要研究的国家或地区。
 3. 在 Series 中搜索并选择需要的卫生、营养或人口统计指标。
 4. 在 Year 中选择需要的统计年份。
@@ -76,7 +76,7 @@ HNP 是综合性统计数据库，并非单一调查或患者级医疗数据库�
 
 **获取路径二：通过 World Bank Indicators API 获取数据**
 
-1. 进入 [[World Bank Indicators API 官方文档](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)]。
+1. 进入 [World Bank Indicators API 官方文档](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)。
 2. 根据研究需求确定国家代码、指标代码及年份范围。
 3. 按照 API V2 的调用规则构建查询地址。
 4. 通过浏览器或 Python 等工具发送请求，获取相应指标数据。
@@ -88,7 +88,7 @@ API 查询地址示例：
 
 其中，国家代码和指标代码需要根据实际查询内容替换。
 
-官方 API 文档：[[Indicators API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)]
+官方 API 文档：[Indicators API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)
 
 ## 5. 适用研究场景
 
@@ -118,7 +118,7 @@ API 查询地址示例：
 
 ### 相关资源与选用建议
 
-若研究重点是全球健康指标、疾病与死亡情况，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是不同国家卫生系统、卫生支出及医疗服务利用情况，可查看 [[OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)]。
+若研究重点是全球健康指标、疾病与死亡情况，可进一步查看 [WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)；若研究重点是不同国家卫生系统、卫生支出及医疗服务利用情况，可查看 [OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)。
 
 ## 8. 知识维护记录
 
@@ -131,10 +131,10 @@ API 查询地址示例：
 
 ## 9. 参考来源
 
-- [[World Bank Health, Nutrition and Population Statistics DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)]
-- [[World Bank Open Data](https://data.worldbank.org/)]
-- [[World Bank DataBank FAQ](https://databank.worldbank.org/FAQ/Html/DataBank-FAQ.html)]
-- [[How do I download data in DataBank?](https://datahelpdesk.worldbank.org/knowledgebase/articles/193477-how-do-i-download-data-in-databank)]
-- [[World Bank Indicators API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)]
-- [[World Bank API Basic Call Structures](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581)]
-- [[World Bank Data Compilation Methodologies](https://datahelpdesk.worldbank.org/knowledgebase/articles/906531)]
+- [World Bank Health, Nutrition and Population Statistics DataBank](https://databank.worldbank.org/source/health-nutrition-and-population-statistics)
+- [World Bank Open Data](https://data.worldbank.org/)
+- [World Bank DataBank FAQ](https://databank.worldbank.org/FAQ/Html/DataBank-FAQ.html)
+- [How do I download data in DataBank?](https://datahelpdesk.worldbank.org/knowledgebase/articles/193477-how-do-i-download-data-in-databank)
+- [World Bank Indicators API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)
+- [World Bank API Basic Call Structures](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581)
+- [World Bank Data Compilation Methodologies](https://datahelpdesk.worldbank.org/knowledgebase/articles/906531)
