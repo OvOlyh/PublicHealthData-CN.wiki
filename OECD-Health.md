@@ -9,8 +9,8 @@
 - 所属分类：卫生服务
 - 来源机构：经济合作与发展组织（Organisation for Economic Co-operation and Development，OECD）
 - 资源类型：国际卫生统计与卫生系统比较数据库
-- 官方网站：[[OECD Health Statistics](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]
-- 数据查询平台：[[OECD Data Explorer](https://data-explorer.oecd.org/)]
+- 官方网站：[OECD Health Statistics](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)
+- 数据查询平台：[OECD Data Explorer](https://data-explorer.oecd.org/)
 - 主要服务对象：公共卫生研究人员、卫生政策制定者、医疗卫生管理人员、学生及需要开展国际卫生比较研究的用户
 
 ## 2. 资源概述
@@ -68,7 +68,7 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 **获取路径一：网页查询与下载**
 
-1. 进入 [[OECD Health Statistics](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]官方页面。
+1. 进入 [OECD Health Statistics](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)官方页面。
 2. 点击 Access the data，进入 OECD Data Explorer。
 3. 在 Health 主题下选择所需数据集，例如 Health expenditure and financing、Health status 或 Healthcare use。
 4. 根据研究需求选择国家、年份、统计指标及其他可用维度。
@@ -77,13 +77,13 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 **获取路径二：通过 SDMX API 获取数据**
 
-1. 进入 [[OECD Data Explorer](https://data-explorer.oecd.org/)]，选择所需卫生数据集。
+1. 进入 [OECD Data Explorer](https://data-explorer.oecd.org/)，选择所需卫生数据集。
 2. 根据需要设置国家、年份和指标等筛选条件。
 3. 点击数据表上方的 Developer API，查看系统生成的数据查询地址。
 4. 复制 API 查询地址，根据需要获取数据及数据结构信息。
 5. 可通过 API 获取 JSON 或 CSV 等格式的数据，具体以接口支持情况为准。
 
-官方 API 使用说明：[[OECD Data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)]
+官方 API 使用说明：[OECD Data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)
 
 ## 5. 适用研究场景
 
@@ -113,7 +113,7 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 ### 相关资源与选用建议
 
-若研究重点是全球疾病、死亡及健康危险因素相关指标，可进一步查看 [[WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)]；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [[World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)]。
+若研究重点是全球疾病、死亡及健康危险因素相关指标，可进一步查看 [WHO GHO](https://github.com/OvOlyh/PublicHealthData-CN/wiki/WHO-GHO)；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)。
 
 ## 8. 知识维护记录
 
@@ -126,9 +126,9 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 ## 9. 参考来源
 
-- [[OECD Health Statistics 官方页面](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)]
-- [[OECD Data Explorer](https://data-explorer.oecd.org/)]
-- [[OECD Health Statistics 2025：Definitions, Sources and Methods](https://www.oecd.org/content/dam/oecd/en/data/datasets/oecd-health-statistics/2025_Table-of-Content-Metadata-OECD-Health-Statistics-2025.pdf)]
-- [[OECD Data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)]
-- [[OECD Data Explorer FAQ](https://www.oecd.org/en/data/insights/data-explainers/2024/09/OECD-DE-FAQ.html)]
-- [[OECD API Best Practices](https://www.oecd.org/en/data/insights/data-explainers/2024/11/Api-best-practices-and-recommendations.html)]
+- [OECD Health Statistics 官方页面](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)
+- [OECD Data Explorer](https://data-explorer.oecd.org/)
+- [OECD Health Statistics 2025：Definitions, Sources and Methods](https://www.oecd.org/content/dam/oecd/en/data/datasets/oecd-health-statistics/2025_Table-of-Content-Metadata-OECD-Health-Statistics-2025.pdf)
+- [OECD Data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)
+- [OECD Data Explorer FAQ](https://www.oecd.org/en/data/insights/data-explainers/2024/09/OECD-DE-FAQ.html)
+- [OECD API Best Practices](https://www.oecd.org/en/data/insights/data-explainers/2024/11/Api-best-practices-and-recommendations.html)
