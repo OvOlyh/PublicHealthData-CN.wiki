@@ -52,13 +52,13 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 | 维度 | 含义 |
 |---|---|
-| Country / Reference area | 国家或地区 |
-| Time period | 统计年份或时间范围 |
-| Indicator / Measure | 具体统计指标 |
-| Unit of measure | 计量单位 |
-| Sex | 性别，适用于提供性别拆分的指标 |
-| Age | 年龄组，适用于提供年龄拆分的指标 |
-| Sector / Provider type | 医疗服务部门或医疗服务提供者类型，具体依指标而定 |
+| `Country` / `Reference area` | 国家或地区 |
+| `Time period` | 统计年份或时间范围 |
+| `Indicator` / `Measure` | 具体统计指标 |
+| `Unit of measure` | 计量单位 |
+| `Sex` | 性别，适用于提供性别拆分的指标 |
+| `Age` | 年龄组，适用于提供年龄拆分的指标 |
+| `Sector` / `Provider type` | 医疗服务部门或医疗服务提供者类型，具体依指标而定 |
 
 ## 4. 数据获取方式
 
