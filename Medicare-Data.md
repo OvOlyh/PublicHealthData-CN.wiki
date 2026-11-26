@@ -105,7 +105,7 @@ API 地址示例：
 
 例如，可以通过 `size` 和 `offset` 参数控制返回记录数量和分页位置。
 
-官方 API 文档：[[CMS Data API Documentation]]
+官方 API 文档：[CMS Data API Documentation](https://data.cms.gov/api-docs)
 
 ## 5. 适用研究场景
 
@@ -142,7 +142,7 @@ API 地址示例：
 
 ## 8. 知识维护记录
 
-- 页面创建者：待填写
+- 页面创建者：淡水鱼
 - 审核者：待安排
 - 创建日期：2026年11月26日
 - 最近核验日期：2026年11月26日
