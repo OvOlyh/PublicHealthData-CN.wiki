@@ -53,16 +53,16 @@ UNICEF Data 汇集全球儿童和妇女状况的统计数据，提供具有国�
 
 ### 相关资源与选用建议
 
-本资源适合查找全球儿童与妇女状况的统计指标。若需美国受访者的访谈、体检和实验室数据，可查看 [NHANES](NHANES)；若需检索多来源健康数据，可查看 [HealthData.gov](HealthData-gov)。
+本资源适合查找全球儿童与妇女状况的统计指标。若需美国受访者的访谈、体检和实验室数据，可查看 [NHANES](NHANES)；若需检索多来源健康数据，可查看 [HealthData.gov](https://github.com/OvOlyh/PublicHealthData-CN/wiki/HealthData%E2%80%90gov)。
 
 ## 8. 知识维护记录
 
 - 页面创建者：OctopusKiss
-- 审核者：待安排
+- 审核者：isma
 - 创建日期：2026年11月19日
-- 最近核验日期：2026年11月19日
+- 最近核验日期：2026年11月26日
 - 修改内容：完成初稿，记录主题浏览、国家查询和 XLSX 下载实践。
-- 相关 Issue：暂无
+- 相关 Issue：见[Issue](https://github.com/OvOlyh/PublicHealthData-CN/issues/1#issue-6617885104)
 
 ## 9. 参考来源
 
