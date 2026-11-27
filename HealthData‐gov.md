@@ -41,7 +41,7 @@ https://chronicdata.cdc.gov/resource/k8w5-7ju6.json?%24select=yearstart%2Clocati
 
 2026年11月26日核验时，该请求返回 **55 条地区记录**，其中 **52 条含评分数值**。`DC`、`GU`、`VI` 三条记录没有 `data_value`；全国汇总记录 `US` 的评分为 **82**。查询结果包含州以外的地区及全国汇总，因此不能把 55 条记录称为“55 个州的评分”。
 
-### [实践：HealthData.gov——从目录检索到母婴护理评分查询](https://github.com/OvOlyh/PublicHealthData-CN/wiki/%E5%AE%9E%E8%B7%B5%EF%BC%9AHealthData.gov%E2%80%94%E2%80%94%E4%BB%8E%E7%9B%AE%E5%BD%95%E6%A3%80%E7%B4%A2%E5%88%B0%E6%AF%8D%E5%A9%B4%E6%8A%A4%E7%90%86%E8%AF%84%E5%88%86%E6%9F%A5%E8%AF%A2
+[实践：HealthData.gov——从目录检索到母婴护理评分查询](https://github.com/OvOlyh/PublicHealthData-CN/wiki/%E5%AE%9E%E8%B7%B5%EF%BC%9AHealthData.gov%E2%80%94%E2%80%94%E4%BB%8E%E7%9B%AE%E5%BD%95%E6%A3%80%E7%B4%A2%E5%88%B0%E6%AF%8D%E5%A9%B4%E6%8A%A4%E7%90%86%E8%AF%84%E5%88%86%E6%9F%A5%E8%AF%A2
 )
 
 ## 5. 适用研究场景
