@@ -152,12 +152,12 @@ CMS 通过官方网站发布 Medicare 相关的统计数据、医疗服务提供
 
 ## 8. 知识维护记录
 
-- 页面创建者：待填写
-- 审核者：待安排
-- 创建日期：待填写
+- 页面创建者：淡水鱼
+- 审核者：OctopusKiss
+- 创建日期：2026年11月26日
 - 最近核验日期：2026年11月30日
 - 最近修改内容：根据页面范围核查意见，将资源范围限定为 Medicare 相关数据，调整基本信息、资源概述、数据主题及数据获取方式，删除非 Medicare 专项数据内容。
-- 相关 Issue：[GitHub Issue #2](https://github.com/OvOlyh/PublicHealthData-CN/issues/2)]
+- 相关 Issue：[GitHub Issue #2](https://github.com/OvOlyh/PublicHealthData-CN/issues/2)
 
 ## 9. 参考来源
 
