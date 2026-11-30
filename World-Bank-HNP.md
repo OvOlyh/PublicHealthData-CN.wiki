@@ -90,6 +90,8 @@ API 查询地址示例：
 
 官方 API 文档：[Indicators API Documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392)
 
+[[实践：World Bank HNP——从卫生指标检索到数据下载]]
+
 ## 5. 适用研究场景
 
 1. **国际人口与健康水平比较：** 比较中国、美国、日本等国家的人口增长率、出生率、死亡率及预期寿命等指标，分析不同国家的人口与健康发展差异。
