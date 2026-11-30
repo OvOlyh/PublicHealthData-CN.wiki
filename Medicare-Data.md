@@ -59,18 +59,18 @@ CMS 通过官方网站发布 Medicare 相关的统计数据、医疗服务提供
 
 | 字段 | 含义 |
 |---|---|
-| 'NPI' | National Provider Identifier，医疗服务提供者国家识别编号 |
-| 'Provider Name' | 医疗服务提供者名称 |
-| 'Provider Type' | 医疗服务提供者类型 |
-| 'State' | 所属州 |
-| 'ZIP Code' | 邮政编码 |
-| 'HCPCS Code' | 医疗服务项目及操作编码 |
-| 'Service Count' | 医疗服务数量，具体定义依数据集而定 |
-| 'Medicare Payment' | Medicare 支付金额 |
-| 'Beneficiary Count' | Medicare 受益人数，具体统计口径依数据集而定 |
-| 'Prescription Drug Name' | 处方药名称 |
-| 'Total Drug Cost' | 处方药总费用 |
-| 'Year' | 数据对应的统计年份 |
+| `NPI` | National Provider Identifier，医疗服务提供者国家识别编号 |
+| `Provider Name` | 医疗服务提供者名称 |
+| `Provider Type` | 医疗服务提供者类型 |
+| `State` | 所属州 |
+| `ZIP Code` | 邮政编码 |
+| `HCPCS Code` | 医疗服务项目及操作编码 |
+| `Service Count` | 医疗服务数量，具体定义依数据集而定 |
+| `Medicare Payment` | Medicare 支付金额 |
+| `Beneficiary Count` | Medicare 受益人数，具体统计口径依数据集而定 |
+| `Prescription Drug Name` | 处方药名称 |
+| `Total Drug Cost` | 处方药总费用 |
+| `Year` | 数据对应的统计年份 |
 
 说明：以上字段为不同 Medicare 数据集中的示例，并非所有数据集均包含这些字段。使用前应查看对应数据集的数据字典和变量说明。
 
