@@ -146,7 +146,7 @@ API 地址示例：
 - 审核者：OctopusKiss
 - 创建日期：2026年11月26日
 - 最近核验日期：2026年11月30日
-- 最近修改内容：完成 CMS 官方开放数据门户、Provider Data Catalog 及 API 文档核查，整理数据主题、获取方式和使用说明。
+- 最近修改内容：更新知识维护记录
 - 相关 Issue：见[Issue](https://github.com/OvOlyh/PublicHealthData-CN/issues/2)
 
 ## 9. 参考来源
