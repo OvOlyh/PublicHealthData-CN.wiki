@@ -117,12 +117,12 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 ## 8. 知识维护记录
 
-- 页面创建者：待填写
-- 审核者：待安排
+- 页面创建者：淡水鱼
+- 审核者：OctopusKiss
 - 创建日期：2026年11月26日
-- 最近核验日期：2026年11月26日
-- 最近修改内容：完成 OECD Health Statistics 官方资料初核、数据主题整理及页面初稿。
-- 相关 Issue：待填写
+- 最近核验日期：2026年11月30日
+- 最近修改内容：完善知识维护记录
+- 相关 Issue：见[Issue](https://github.com/OvOlyh/PublicHealthData-CN/issues/3)
 
 ## 9. 参考来源
 
