@@ -4,158 +4,168 @@
 
 ## 1. 基本信息
 
-- 英文名称：Centers for Medicare & Medicaid Services Data（CMS Data）
-- 中文名称：美国医疗保险和医疗补助服务中心开放数据
+- 英文名称：Medicare Data
+- 中文名称：美国联邦医疗保险相关数据
 - 所属分类：卫生服务
-- 来源机构：美国医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services，CMS）
-- 资源类型：美国医疗保障、医疗服务利用及医疗卫生资源开放数据平台
-- 官方网站：[CMS Data](https://data.cms.gov/)
-- 医疗服务提供者数据平台：[Provider Data Catalog](https://data.cms.gov/provider-data/)
-- 官方开发者平台：[CMS Developer Tools](https://developer.cms.gov/)
-- 主要服务对象：公共卫生研究人员、卫生政策制定者、卫生服务研究人员、医疗管理人员及需要开展美国医疗保障数据分析的用户
+- 数据管理机构：美国医疗保险和医疗补助服务中心（Centers for Medicare & Medicaid Services，CMS）
+- 资源类型：医疗保险参保、医疗服务利用、医疗费用支付及处方药相关公开数据
+- 官方数据入口：[CMS Data](https://data.cms.gov/)
+- Medicare 统计数据：[CMS Program Statistics](https://data.cms.gov/collection/cms-program-statistics)
+- 医疗服务提供者数据：[CMS Provider Data Catalog](https://data.cms.gov/provider-data/)
+- 主要服务对象：公共卫生研究人员、卫生服务研究人员、卫生政策制定者及医疗管理人员
+
+说明：本页面仅介绍 Medicare（美国联邦医疗保险）相关数据，不涵盖 CMS 管理的全部开放数据资源。CMS Data 是官方数据发布平台，Medicare 是本页面关注的具体医疗保障项目。
 
 ## 2. 资源概述
 
-Medicare Data 主要指美国医疗保险和医疗补助服务中心（CMS）发布的 Medicare 相关公开数据资源。CMS 是美国联邦卫生与公众服务部（HHS）下属机构，负责管理 Medicare、Medicaid 等医疗保障项目。
+Medicare 是美国联邦政府管理的医疗保险项目，主要面向 65 岁及以上人群，以及符合条件的部分年轻残障人士和特定疾病患者。该项目由美国医疗保险和医疗补助服务中心（CMS）负责管理。
 
-CMS Data 是其主要开放数据平台，提供与 Medicare Fee-for-Service、特殊医疗保障项目及健康保险市场相关的数据。数据内容涉及医疗服务提供者、医疗服务项目、医疗服务利用、费用支付及医疗保障相关信息。
+Medicare 主要包括以下几个部分：
 
-此外，CMS 还提供独立的 Provider Data Catalog，主要收录 Medicare 认证医疗机构及医疗服务提供者的相关数据，包括医院、护理院、医师和家庭医疗服务机构等。
+- **Medicare Part A（Hospital Insurance）**：医院保险，主要涉及住院治疗、专业护理机构护理、临终关怀及部分家庭医疗服务。
+- **Medicare Part B（Medical Insurance）**：医疗保险，主要涉及医生服务、门诊医疗、预防性服务及部分医疗设备。
+- **Medicare Part C（Medicare Advantage）**：由经 CMS 批准的私人保险计划提供 Medicare 福利，通常整合 Part A 和 Part B 的保障内容，部分计划还包含 Part D 药品保障。
+- **Medicare Part D（Prescription Drug Coverage）**：处方药保险，主要用于覆盖符合条件的处方药费用。
 
-需要注意，CMS Data 并不是单一的 Medicare 数据库，而是由多个数据集组成的开放数据平台。不同数据集的研究对象、统计层级、数据年份及字段结构可能不同。部分数据为去标识化公开数据或汇总统计数据，不能将其视为完整的 Medicare 参保人个体电子病历。
+CMS 通过官方网站发布 Medicare 相关的统计数据、医疗服务提供者信息、医疗服务利用与支付数据、处方药数据及部分公开理赔数据。
+
+这些数据可用于分析 Medicare 参保人群特征、医疗服务利用情况、医疗费用支出、处方药使用及不同地区医疗服务资源分布等问题。
+
+需要注意，Medicare Data 并不是一个统一的患者级电子病历数据库。不同公开数据集在研究对象、数据粒度、统计口径及隐私保护处理方面存在差异，部分数据为汇总统计或去标识化数据。
 
 ## 3. 数据内容与结构
 
-- 主要数据主题：Medicare 参保及相关项目、医疗服务提供者、医疗服务利用、医疗费用与支付、处方药、医疗机构质量及医疗保障相关数据等。
-- 覆盖范围：主要涉及美国 Medicare 项目及 CMS 管理的其他相关医疗保障项目，具体覆盖人群和地区因数据集而异。
-- 时间范围：不同数据集的统计年份和更新频率不同，部分数据按月、季度或年度更新，具体以数据集发布信息为准。
-- 数据粒度：包括医疗服务提供者、医疗机构、地理区域及汇总统计等不同层级；部分公开数据经过隐私保护处理。
-- 可用数据形式：支持在线查询、交互式数据展示、文件下载及 API 获取，具体格式取决于数据集。
+- 主要数据主题：Medicare 参保情况、医疗服务提供者、医疗服务利用、医疗费用支付、处方药使用及 Medicare 相关理赔数据。
+- 覆盖范围：主要涉及美国 Medicare 项目，具体覆盖 Original Medicare、Medicare Advantage 和 Part D 等不同项目，取决于具体数据集。
+- 时间范围：不同数据集的统计年份和更新频率不同，部分数据按月更新，部分按年度发布。
+- 数据粒度：包括参保人群汇总统计、医疗服务提供者、医疗机构、地理区域及去标识化理赔记录等不同层级。
+- 可用数据形式：包括 CSV、Excel、ZIP、PDF 及部分数据集支持的 API，具体以数据集页面为准。
 
 ### 主要数据主题
 
 | 数据主题 | 主要内容 |
 |---|---|
-| Medicare Fee-for-Service | Medicare 按服务付费项目相关数据，包括医疗服务提供者、服务项目及相关统计信息 |
-| 医疗服务提供者（Providers） | 医师、非医师执业人员、医院及其他 Medicare 相关医疗服务提供者信息 |
-| 医疗服务利用（Utilization） | 医疗服务项目、诊疗次数、服务数量及不同地区的医疗服务利用情况 |
-| 医疗费用与支付（Payments） | 医疗服务收费、Medicare 支付金额及相关费用统计 |
-| 处方药（Prescription Drugs） | Medicare Part D 处方药相关数据，包括处方医师及药品使用情况 |
-| 医疗机构质量（Quality of Care） | Medicare 认证医院、护理院及其他医疗机构的质量评价指标 |
-| 医疗保障项目（CMS Programs） | Medicare 及 CMS 管理的其他医疗保障项目相关数据 |
-| 健康保险市场（Health Insurance Marketplace） | 符合条件的医疗保险计划及相关保险市场信息 |
+| Medicare Enrollment | Medicare 总参保人数、Original Medicare 和 Medicare Advantage 参保情况、新参保人数及地区分布 |
+| Medicare Providers | 接受 Medicare 的医生、其他医疗服务提供者及医疗机构相关信息 |
+| Medicare Use and Payment | Medicare Part A、Part B 医疗服务利用、医疗费用及项目支付情况 |
+| Medicare Advantage | Medicare Advantage 参保、计划、服务利用及相关统计信息 |
+| Medicare Part D | 处方药使用、处方数量、药品费用、处方医师及药品相关信息 |
+| Medicare Claims | Medicare 相关公开理赔数据，包括符合公开发布条件的去标识化理赔信息 |
+| Medicare Beneficiary Characteristics | Medicare 受益人的人口学特征、健康状况、医疗服务使用及相关调查统计 |
 
 ### 常见数据字段
 
-CMS Data 并不存在适用于所有数据集的统一字段结构，具体字段应以各数据集的数据字典为准。部分常见字段包括：
+不同 Medicare 数据集的字段结构并不统一，以下为部分数据集中可能出现的字段示例：
 
 | 字段 | 含义 |
 |---|---|
-| `NPI` | `National Provider Identifier`，医疗服务提供者国家识别编号 |
-| `Provider Name` | 医疗服务提供者名称 |
-| `Provider Type` | 医疗服务提供者类型 |
-| `State` | 所属州 |
-| `ZIP Code` | 邮政编码 |
-| `HCPCS Code` | 医疗服务项目及操作编码 |
-| `Service Count` | 医疗服务数量，具体定义依数据集而定 |
-| `Medicare Payment` | `Medicare` 支付金额，具体统计口径依数据集而定 |
-| `Submitted Charges` | 医疗服务提供者提交的收费金额 |
-| `Year` | 数据对应的统计年份 |
+| 'NPI' | National Provider Identifier，医疗服务提供者国家识别编号 |
+| 'Provider Name' | 医疗服务提供者名称 |
+| 'Provider Type' | 医疗服务提供者类型 |
+| 'State' | 所属州 |
+| 'ZIP Code' | 邮政编码 |
+| 'HCPCS Code' | 医疗服务项目及操作编码 |
+| 'Service Count' | 医疗服务数量，具体定义依数据集而定 |
+| 'Medicare Payment' | Medicare 支付金额 |
+| 'Beneficiary Count' | Medicare 受益人数，具体统计口径依数据集而定 |
+| 'Prescription Drug Name' | 处方药名称 |
+| 'Total Drug Cost' | 处方药总费用 |
+| 'Year' | 数据对应的统计年份 |
 
-说明：以上为不同 CMS 数据集中可能出现的字段示例，并非所有数据集均包含这些字段。部分数据集还可能包含服务类别、医疗机构类型、患者数量及其他统计变量。
+说明：以上字段为不同 Medicare 数据集中的示例，并非所有数据集均包含这些字段。使用前应查看对应数据集的数据字典和变量说明。
 
 ## 4. 数据获取方式
 
 - 是否可以直接在线浏览：可以。
-- 是否支持下载或结构化获取：支持数据文件下载及 API 获取，具体格式和接口因数据集而异。
-- 是否需要注册或申请：公开数据通常可以直接访问和下载；API 的具体访问要求以对应数据集的接口说明为准。
+- 是否支持下载：支持，具体取决于数据集。
+- 是否支持 API：部分结构化数据集支持 API 获取。
+- 是否需要注册或申请：公开数据通常可以直接访问和下载；部分详细 Medicare 理赔研究数据需要通过指定渠道申请。
 
-**获取路径一：通过 [CMS Data](https://data.cms.gov/) 网页查询与下载**
+### 获取路径一：通过 CMS Data 查询 Medicare 数据
 
-1. 进入 [CMS Data](https://data.cms.gov/) 官方网站。
-2. 在首页搜索框中输入关键词，例如 Medicare、Utilization、Payment 或 Provider。
-3. 根据研究需求选择对应的数据集。
-4. 进入数据集详情页面，查看数据集介绍、更新时间、数据字典及相关说明。
-5. 点击数据表查看具体字段和数据内容。
-6. 使用页面提供的下载功能获取数据文件，具体可用格式以数据集页面为准。
-7. 下载后核对数据字典、统计口径和数据年份，确保符合研究需求。
+1. 进入 [CMS Data 官方网站](https://data.cms.gov/)。
+2. 在搜索框中输入 Medicare 或具体数据主题，例如 Medicare Enrollment、Medicare Provider、Medicare Part D。
+3. 根据研究需求选择对应的 Medicare 数据集。
+4. 进入数据集详情页面，查看数据集介绍、统计年份、更新时间及数据字典。
+5. 根据需要查看数据表或使用页面提供的下载功能。
+6. 下载所需数据，并记录数据集名称、获取日期和统计年份。
 
-**获取路径二：通过 Provider Data Catalog 查询**
+### 获取路径二：通过 [CMS Program Statistics](https://data.cms.gov/collection/cms-program-statistics) 获取统计数据
+
+1. 进入 [CMS Program Statistics](https://data.cms.gov/collection/cms-program-statistics)。
+2. 根据研究需求选择以下类别：
+   - Medicare Enrollment
+   - Medicare Providers
+   - Medicare Use and Payment
+3. 选择相应的统计报告，例如 Medicare Total Enrollment、Original Medicare Enrollment 或 Medicare Part D。
+4. 查看统计表及对应的方法说明。
+5. 使用页面提供的下载功能获取报告文件。
+
+注意：CMS Program Statistics 中的部分报告以统计表形式发布，并非所有报告都支持机器可读格式或 API 查询，应以具体页面说明为准。
+
+### 获取路径三：通过 Provider Data Catalog 查询 Medicare 医疗服务提供者数据
 
 1. 进入 [CMS Provider Data Catalog](https://data.cms.gov/provider-data/)。
-2. 根据研究主题选择相应类别，例如 Hospitals、Nursing Homes 或 Physicians。
-3. 检索需要的医疗机构或医疗服务提供者数据集。
-4. 进入数据集详情页面，查看数据表、数据字典及 API 文档。
-5. 根据需要下载 CSV 文件或使用对应 API 获取数据。
+2. 根据研究需求检索与 Medicare 相关的医疗服务提供者或医疗机构数据。
+3. 选择相应数据集，查看数据说明和变量信息。
+4. 下载数据文件，获取医疗服务提供者相关信息。
+5. 核对数据集是否明确涉及 Medicare 项目，避免将其他非 Medicare 专项数据混入分析。
 
-**获取路径三：通过 CMS Data API 获取数据**
+### 获取路径四：通过 Medicare Claims Public Use Files 获取公开理赔数据
 
-1. 进入 [CMS Data API 官方文档](https://data.cms.gov/api-docs)。
-2. 在 CMS Data 中检索需要的数据集，进入对应的数据集详情页面。
-3. 点击 Access API，获取该数据集的唯一标识符（Dataset ID）。
-4. 根据 API 文档构建数据请求地址。
-5. 通过浏览器、Python 或其他编程工具发送请求，获取 JSON 格式的数据。
-6. 根据数据集规模设置分页参数，保存数据并核对字段信息。
+1. 进入 [CMS Medicare Claims Public Use Files 相关说明](https://www.hhs.gov/guidance/document/basic-stand-alone-bsa-medicare-claims-public-use-files-pufs)。
+2. 根据研究需求选择相应的 Medicare 理赔公开数据文件。
+3. 查看对应的数据文件说明、变量定义和使用限制。
+4. 下载符合公开使用条件的去标识化数据文件。
+5. 根据数据说明进行后续数据整理和研究分析。
 
-API 地址示例：
-
-`https://data.cms.gov/data-api/v1/dataset/{dataset_id}/data`
-
-其中，`{dataset_id}` 需要替换为实际数据集的唯一标识符。
-
-例如，可以通过 `size` 和 `offset` 参数控制返回记录数量和分页位置。
-
-官方 API 文档：[CMS Data API Documentation](https://data.cms.gov/api-docs)
+注意：公开理赔文件经过隐私保护处理，不等同于完整的 Medicare 患者理赔数据库。需要详细患者级理赔数据的研究，应了解 CMS 对研究数据申请的相关要求。
 
 ## 5. 适用研究场景
 
-1. **医疗服务利用研究：** 利用 Medicare 相关医疗服务利用数据，分析不同地区、医疗服务提供者及服务项目的利用情况，研究美国医疗服务供给与需求差异。
-2. **医疗费用与支付研究：** 利用医疗服务收费和 Medicare 支付数据，比较不同医疗服务项目、医疗机构及服务提供者的费用差异。
-3. **医疗服务提供者研究：** 利用 NPI、医疗服务提供者类型及地理位置等信息，分析美国医疗卫生资源分布和服务供给情况。
-4. **医疗机构质量评价：** 利用 Provider Data Catalog 中医院、护理院及其他医疗机构的质量指标，比较不同医疗机构的服务质量。
-5. **处方药使用研究：** 利用 Medicare Part D 相关数据，分析处方药使用、药品类别及处方医师相关情况。
-6. **医疗保障政策研究：** 结合 Medicare 相关数据，研究医疗保障项目、医疗服务利用及支付政策之间的关系。
+1. **医疗保险参保情况研究：** 利用 Medicare 参保统计数据，分析不同地区、年龄群体及不同保险计划的参保情况和变化趋势。
+2. **医疗服务利用研究：** 利用 Medicare Part A、Part B 及 Medicare Advantage 相关数据，分析住院、门诊、医生服务及其他医疗服务的利用情况。
+3. **医疗费用与支付研究：** 利用 Medicare 医疗服务支付数据，分析不同医疗服务项目、医疗机构及地区之间的费用差异。
+4. **处方药使用研究：** 利用 Medicare Part D 相关数据，分析处方药使用情况、药品费用及不同地区的处方药利用差异。
+5. **医疗服务资源分布研究：** 利用 Medicare 医疗服务提供者数据，分析不同地区接受 Medicare 的医疗服务提供者和医疗机构分布情况。
+6. **医疗保障政策研究：** 利用 Medicare 参保、医疗服务利用及费用支付数据，研究 Medicare 相关医疗保障政策及其与医疗服务利用之间的关系。
 
 ## 6. 使用注意事项
 
-- CMS Data 包含多个不同类型的数据集，使用前应明确研究对象和具体数据集，不能将不同数据集直接视为同一数据来源。
-- 不同数据集的统计单位可能不同，包括医疗服务提供者、医疗机构、地理区域及汇总统计数据，分析前应明确观察单位。
-- Medicare Fee-for-Service 数据不能直接代表 Medicare Advantage 等其他医疗保障模式的全部服务利用情况。
-- 医疗服务收费金额与 Medicare 实际支付金额并不相同，应根据具体字段定义区分 Submitted Charges、Allowed Amount 和 Medicare Payment。
-- 部分数据经过隐私保护处理，例如对涉及较少受益人的统计信息进行抑制，因此公开数据可能无法提供完整的个体层面信息。
-- 不同数据集的更新时间和统计年份可能存在差异，开展纵向比较时应注意数据版本和时间口径。
-- NPI 是医疗服务提供者识别编号，不是患者个人识别编号，不能将其作为患者身份标识。
-- 不同数据集的医疗服务编码和统计定义可能不同，使用 HCPCS 等编码时应核对对应的编码说明。
-- CMS 公开数据不能直接替代 Medicare Claims 等完整医疗保险理赔数据，不能仅凭公开数据开展需要完整患者诊疗记录的临床研究。
-- 使用 API 获取数据时，应记录数据集 ID、查询参数、获取日期和数据版本，以便后续复现。
-- 开展研究或发表成果时，应注明 CMS 及具体数据集来源，并按照相关数据使用说明进行引用。
+- Medicare Data 涉及多个不同数据集，使用前应明确研究对象和数据所属项目，不能将所有 CMS 开放数据都视为 Medicare 数据。
+- Medicare Part A、Part B、Part C 和 Part D 的保障范围不同，开展研究时应明确具体涉及的保险部分。
+- Original Medicare 与 Medicare Advantage 在医疗服务支付方式、数据收集及统计口径方面存在差异，不宜未经处理直接合并比较。
+- Medicare 参保人数、医疗服务利用人数和医疗服务提供者数量属于不同统计单位，应注意区分。
+- 医疗服务收费金额、允许支付金额和 Medicare 实际支付金额并不相同，使用费用数据时应核对字段定义。
+- Medicare Part D 相关处方药数据可能涉及处方数量、药品费用及处方医师等不同统计维度，不能直接等同于患者实际服药情况。
+- 部分公开数据经过汇总或去标识化处理，不包含完整患者个人身份及全部诊疗记录。
+- Medicare Claims Public Use Files 与完整 Medicare Claims 数据在数据粒度和变量完整性方面存在差异，不能将公开文件视为完整理赔数据库。
+- 不同数据集的统计年份、更新频率和数据覆盖范围可能不同，开展时间趋势研究时应注意数据版本。
+- NPI 是医疗服务提供者识别编号，不是患者个人识别编号。
+- 使用数据时应查阅对应的数据字典、统计方法和数据使用说明，避免因统计口径不同产生错误解释。
 
 ## 7. 资源评价
 
-- 优势：数据来源于美国官方医疗保障管理机构，具有较高的权威性；涵盖医疗服务提供者、医疗服务利用、费用支付及医疗机构质量等多个方面；支持在线查询、数据下载及 API 获取，适合开展医疗服务和卫生政策相关研究。
-- 局限：不同数据集的统计口径、覆盖范围和数据更新频率存在差异；部分公开数据经过隐私保护或汇总处理，缺乏完整患者级临床信息；Medicare 数据主要反映特定医疗保障项目，不能直接代表美国全部人口的医疗服务情况。
-- 推荐使用人群：公共卫生研究人员、卫生服务研究人员、卫生政策研究人员、医疗管理人员及需要开展美国医疗保障与医疗服务利用研究的数据使用者。
-
-### 相关资源与选用建议
-
-若研究重点是国际卫生支出、医疗资源及卫生服务利用的跨国比较，可进一步查看 [OECD Health](https://github.com/OvOlyh/PublicHealthData-CN/wiki/OECD-Health)；若研究重点是全球人口、卫生筹资及卫生发展指标，可查看 [World Bank HNP](https://github.com/OvOlyh/PublicHealthData-CN/wiki/World-Bank-HNP)。
+- 优势：数据来源于美国联邦医疗保险管理机构 CMS，具有较高的官方权威性；涉及 Medicare 参保、医疗服务利用、费用支付、医疗服务提供者及处方药等多个方面；部分数据支持在线查询、文件下载及 API 获取，适合开展医疗保障和卫生服务研究。
+- 局限：不同数据集的统计口径、覆盖范围和更新频率存在差异；部分公开数据以汇总统计或去标识化形式发布，无法提供完整患者级临床信息；Original Medicare、Medicare Advantage 和 Part D 等数据的覆盖范围不同，需要根据研究目的选择。
+- 推荐使用人群：公共卫生研究人员、卫生服务研究人员、卫生政策研究人员、医疗管理人员及关注美国 Medicare 医疗保障项目的研究人员。
 
 ## 8. 知识维护记录
 
-- 页面创建者：淡水鱼
-- 审核者：OctopusKiss
-- 创建日期：2026年11月26日
+- 页面创建者：待填写
+- 审核者：待安排
+- 创建日期：待填写
 - 最近核验日期：2026年11月30日
-- 最近修改内容：更新知识维护记录
-- 相关 Issue：见[Issue](https://github.com/OvOlyh/PublicHealthData-CN/issues/2)
+- 最近修改内容：根据页面范围核查意见，将资源范围限定为 Medicare 相关数据，调整基本信息、资源概述、数据主题及数据获取方式，删除非 Medicare 专项数据内容。
+- 相关 Issue：[GitHub Issue #2](https://github.com/OvOlyh/PublicHealthData-CN/issues/2)]
 
 ## 9. 参考来源
 
 - [CMS Data 官方数据门户](https://data.cms.gov/)
-- [CMS Data About 页面](https://data.cms.gov/about)
-- [CMS Data API 官方文档](https://data.cms.gov/api-docs)
-- [CMS Developer Tools - Data.CMS.gov](https://developer.cms.gov/data-cms)
-- [CMS Provider Data Catalog](https://data.cms.gov/provider-data/)
-- [Provider Data Catalog - About](https://data.cms.gov/provider-data/about)
+- [CMS Program Statistics（Medicare 统计数据）](https://data.cms.gov/collection/cms-program-statistics)
+- [CMS Provider Data Catalog（医疗服务提供者数据）](https://data.cms.gov/provider-data/)
+- [CMS Medicare Advantage / Part D Contract and Enrollment Data](https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-advantagepart-d-contract-and-enrollment-data)
+- [Medicare Part D Prescribers](https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers)
+- [CMS Medicare Claims Public Use Files（HHS 官方说明）](https://www.hhs.gov/guidance/document/basic-stand-alone-bsa-medicare-claims-public-use-files-pufs)
+- [CMS Data API Documentation](https://data.cms.gov/api-docs)
 - [CMS Data Available to Everyone](https://www.cms.gov/data-research/cms-data/data-available-everyone)
-- [CMS Data FAQ](https://data.cms.gov/sites/default/files/2026-09/7959b87b-b862-40c2-9d8c-a1b12ec6c0a0/API%20FAQ%201_7.pdf)
