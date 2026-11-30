@@ -90,7 +90,7 @@ CMS 通过官方网站发布 Medicare 相关的统计数据、医疗服务提供
 5. 根据需要查看数据表或使用页面提供的下载功能。
 6. 下载所需数据，并记录数据集名称、获取日期和统计年份。
 
-### 获取路径二：通过 [CMS Program Statistics](https://data.cms.gov/collection/cms-program-statistics) 获取统计数据
+### 获取路径二：通过 CMS Program Statistics 获取统计数据
 
 1. 进入 [CMS Program Statistics](https://data.cms.gov/collection/cms-program-statistics)。
 2. 根据研究需求选择以下类别：
