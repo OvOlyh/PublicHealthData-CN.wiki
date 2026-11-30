@@ -128,7 +128,10 @@ OECD Health Statistics 通过不同数据集提供统计指标，具体维度随
 
 - [OECD Health Statistics 官方页面](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)
 - [OECD Data Explorer](https://data-explorer.oecd.org/)
-- [OECD Health Statistics 2025：Definitions, Sources and Methods](https://www.oecd.org/content/dam/oecd/en/data/datasets/oecd-health-statistics/2025_Table-of-Content-Metadata-OECD-Health-Statistics-2025.pdf)
+- [OECD Health Statistics 2025：Definitions, Sources and Methods（PDF）](https://www.oecd.org/content/dam/oecd/en/data/datasets/oecd-health-statistics/2025_Table-of-Content-Metadata-OECD-Health-Statistics-2025.pdf)
+- [OECD Health Statistics 2026 官方页面](https://www.oecd.org/en/data/datasets/oecd-health-statistics.html)
+- [OECD Data Explorer 2026 数据查询平台](https://data-explorer.oecd.org/)
+- [Health Status 数据集（2026）](https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ELS.HD&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_HEALTH_STAT%40DF_HEALTH_STATUS)
 - [OECD Data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html)
 - [OECD Data Explorer FAQ](https://www.oecd.org/en/data/insights/data-explainers/2024/09/OECD-DE-FAQ.html)
 - [OECD API Best Practices](https://www.oecd.org/en/data/insights/data-explainers/2024/11/Api-best-practices-and-recommendations.html)
