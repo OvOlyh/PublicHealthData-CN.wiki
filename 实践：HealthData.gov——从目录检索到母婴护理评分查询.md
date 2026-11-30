@@ -57,7 +57,7 @@ HealthData.gov 数据集：https://healthdata.gov/CDC/Nutrition-Physical-Activit
 原始数据页：https://chronicdata.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Policy-and/k8w5-7ju6
 查询对象：美国各地区 2024 年医院母婴护理 mPINC 平均评分
 筛选条件：yearstart='2024'；questionid='Q009'；按 locationabbr 排序
-实际结果：2026 年 11 月 26 日核验时返回 55 条记录，其中 52 条含 data_value；DC、GU、VI 的数值缺失；US 全国汇总评分为 82。
+实际结果：2026 年 11 月 27 日核验时返回 55 条记录，其中 52 条含 data_value；DC、GU、VI 的数值缺失；US 全国汇总评分为 82。
 下载或导出文件：HDG-mPINC-2024.json〔保存后确认〕
 字段核验：yearstart、locationabbr、locationdesc、question、data_value
 截图或证据编号：HDG-01-目录检索.png；HDG-02-原始数据与字段.png；HDG-03-筛选结果.png
