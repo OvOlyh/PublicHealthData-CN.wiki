@@ -39,7 +39,7 @@ HealthData.gov 提供健康与公共服务领域的数据、工具和资源，�
 https://chronicdata.cdc.gov/resource/k8w5-7ju6.json?%24select=yearstart%2Clocationabbr%2Clocationdesc%2Cquestion%2Cdata_value&%24where=yearstart%3D%272024%27%20AND%20questionid%3D%27Q009%27&%24order=locationabbr
 ```
 
-2026年11月26日核验时，该请求返回 **55 条地区记录**，其中 **52 条含评分数值**。`DC`、`GU`、`VI` 三条记录没有 `data_value`；全国汇总记录 `US` 的评分为 **82**。查询结果包含州以外的地区及全国汇总，因此不能把 55 条记录称为“55 个州的评分”。
+2026年11月27日核验时，该请求返回 **55 条地区记录**，其中 **52 条含评分数值**。`DC`、`GU`、`VI` 三条记录没有 `data_value`；全国汇总记录 `US` 的评分为 **82**。查询结果包含州以外的地区及全国汇总，因此不能把 55 条记录称为“55 个州的评分”。
 
 [实践：HealthData.gov——从目录检索到母婴护理评分查询](https://github.com/OvOlyh/PublicHealthData-CN/wiki/%E5%AE%9E%E8%B7%B5%EF%BC%9AHealthData.gov%E2%80%94%E2%80%94%E4%BB%8E%E7%9B%AE%E5%BD%95%E6%A3%80%E7%B4%A2%E5%88%B0%E6%AF%8D%E5%A9%B4%E6%8A%A4%E7%90%86%E8%AF%84%E5%88%86%E6%9F%A5%E8%AF%A2
 )
@@ -72,8 +72,8 @@ https://chronicdata.cdc.gov/resource/k8w5-7ju6.json?%24select=yearstart%2Clocati
 - 页面创建者：OctopusKiss
 - 审核者：Isma
 - 创建日期：2026年11月18日
-- 最近核验日期：2026年11月18日
-- 修改内容：完成平台介绍，记录关键词检索、原始页面核对及 CSV 下载实践，发现并记录许可标注差异。
+- 最近核验日期：2026年11月30日
+- 修改内容：修改措辞错误。
 - 相关 Issue：暂无。
 
 ## 9. 参考来源
