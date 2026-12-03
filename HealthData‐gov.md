@@ -73,7 +73,7 @@ https://chronicdata.cdc.gov/resource/k8w5-7ju6.json?%24select=yearstart%2Clocati
 - 审核者：Isma
 - 创建日期：2026年11月18日
 - 最近核验日期：2026年11月30日
-- 修改内容：修改措辞错误。
+- 修改内容：修改命名问题。
 - 相关 Issue：暂无。
 
 ## 9. 参考来源
@@ -81,6 +81,6 @@ https://chronicdata.cdc.gov/resource/k8w5-7ju6.json?%24select=yearstart%2Clocati
 - [HealthData.gov 官方网站](https://healthdata.gov/)
 - [示例数据集在 HealthData.gov 的详情页](https://healthdata.gov/CDC/Nutrition-Physical-Activity-and-Obesity-Policy-and/8p3t-sevr/about_data)
 - [示例数据集的 CDC 原始页面](https://chronicdata.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Policy-and/k8w5-7ju6)
-- 本次下载文件：Nutrition,_Physical_Activity,_and_Obesity_-_Policy_and_Environmental_Data_20261118.csv
+- 本次下载文件：HDG-mPINC-2024.json
 
 [返回人群健康专题导航](https://github.com/OvOlyh/PublicHealthData-CN/wiki/Population%E2%80%90Health%E2%80%90Data)
